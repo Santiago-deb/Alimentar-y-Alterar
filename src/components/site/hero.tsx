@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, PawPrint, Sprout } from "lucide-react";
+import { ArrowRight, ArrowUpRight, PawPrint, Sprout } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { HERO, INSCRIPCIONES_ABIERTAS } from "@/data/content";
 import { Blob } from "./decorative";
@@ -66,6 +66,18 @@ export function Hero() {
                 <a href={HERO.primaryCta.href} target="_blank" rel="noopener noreferrer">
                   {HERO.primaryCta.label}
                   <ArrowRight aria-hidden="true" className="size-4" />
+                </a>
+              </Button>
+            ) : null}
+            {HERO.surveyCta.href ? (
+              <Button
+                asChild
+                size="lg"
+                className="h-12 rounded-full bg-olive-600 px-7 text-base font-bold text-cream-50 shadow-card hover:bg-olive-700"
+              >
+                <a href={HERO.surveyCta.href} target="_blank" rel="noopener noreferrer">
+                  {HERO.surveyCta.label}
+                  <ArrowUpRight aria-hidden="true" className="size-4" />
                 </a>
               </Button>
             ) : null}

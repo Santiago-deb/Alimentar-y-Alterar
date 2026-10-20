@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, Clock, Lock } from "lucide-react";
+import { ArrowUpRight, ClipboardList, Clock, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   INSCRIPCIONES_ABIERTAS,
@@ -78,7 +78,7 @@ export function Join() {
         )}
       </FadeIn>
 
-      {/* Encuesta ciudadana (próximamente) */}
+      {/* Encuesta ciudadana */}
       <FadeIn delay={0.1} className="mt-12 md:mt-16">
         <div className="mx-auto flex max-w-4xl flex-col gap-5 rounded-3xl border border-cream-50/15 bg-cream-50/[0.07] p-6 sm:flex-row sm:items-center sm:justify-between md:p-7">
           <div className="flex items-start gap-4">
@@ -86,14 +86,20 @@ export function Join() {
               aria-hidden="true"
               className="hidden size-12 shrink-0 items-center justify-center rounded-2xl bg-tan-300/20 text-tan-300 sm:flex"
             >
-              <Clock className="size-6" />
+              {surveyEnabled ? (
+                <ClipboardList className="size-6" />
+              ) : (
+                <Clock className="size-6" />
+              )}
             </span>
             <div>
               <h3 className="font-heading text-lg font-semibold text-cream-50 md:text-xl">
                 {JOIN.survey.title}
               </h3>
               <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-cream-100/80">
-                {JOIN.survey.description}
+                {surveyEnabled
+                  ? JOIN.survey.description
+                  : JOIN.survey.upcomingDescription}
               </p>
             </div>
           </div>

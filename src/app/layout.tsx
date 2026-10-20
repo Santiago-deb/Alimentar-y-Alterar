@@ -62,7 +62,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
+      {/* suppressHydrationWarning: extensiones del navegador agregan clases al body */}
       <body
+        suppressHydrationWarning
         className={`${lora.variable} ${nunitoSans.variable} font-sans antialiased bg-cream-50 text-forest-900`}
       >
         {children}

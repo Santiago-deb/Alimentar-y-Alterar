@@ -5,11 +5,14 @@ import type { NextConfig } from "next";
  * (las fuentes de next/font se sirven desde el mismo dominio). Los formularios
  * de Google se abren como links externos, no embebidos.
  * 'unsafe-inline' en scripts lo requiere Next para hidratar sin nonces.
+ * 'unsafe-eval' solo en desarrollo: React lo usa para depurar y nunca en producción.
  * vercel.live: barra de comentarios de Vercel en los deploys de preview.
  */
+const isDev = process.env.NODE_ENV === "development";
+
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://vercel.live",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://vercel.live`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:",
   "font-src 'self'",

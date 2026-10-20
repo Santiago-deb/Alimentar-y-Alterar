@@ -27,11 +27,10 @@ export const JOIN_FORM_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSe0aZD4092QcUHujSw2XPkT1Sy27U6y6pCB6hen6wDEKovsuA/viewform";
 
 /**
- * URL de la encuesta ciudadana «Antes y Después» (Google Forms).
- * Todavía no está disponible: mientras la constante esté vacía, la UI muestra
- * el estado "Disponible próximamente". Para habilitarla, completar el valor.
+ * URL de la encuesta ciudadana «Encuesta Lago del Fuerte» (Google Forms).
+ * Si la constante queda vacía, la UI muestra el estado "Disponible próximamente".
  */
-export const SURVEY_FORM_URL = "";
+export const SURVEY_FORM_URL = "https://forms.gle/imn3zQLfpUr4Evr59";
 
 /* ------------------------------------------------------------------ */
 /*  Identidad del sitio                                                */
@@ -98,6 +97,10 @@ export const HERO = {
   primaryCta: {
     label: "Quiero sumarme al equipo",
     href: JOIN_FORM_URL,
+  },
+  surveyCta: {
+    label: "Responder la encuesta",
+    href: SURVEY_FORM_URL,
   },
   secondaryCta: {
     label: "Conocer el proyecto",
@@ -354,7 +357,10 @@ export const JOIN = {
   survey: {
     title: "Encuesta ciudadana",
     description:
-      "Próximamente vas a poder participar de la encuesta «Antes y Después» sobre convivencia con la fauna del lago.",
+      "Contanos cómo te relacionás con la fauna del Lago del Fuerte. Son unas pocas preguntas y nos ayudan a medir el impacto del proyecto.",
+    /** Texto mientras SURVEY_FORM_URL esté vacía. */
+    upcomingDescription:
+      "Próximamente vas a poder participar de la encuesta sobre convivencia con la fauna del lago.",
     ctaLabel: "Participar de la encuesta",
     disabledLabel: "Disponible próximamente",
   },
