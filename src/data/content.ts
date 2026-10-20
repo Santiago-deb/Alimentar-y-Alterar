@@ -5,7 +5,6 @@ import {
   Code2,
   Globe,
   MapPin,
-  Palette,
   PawPrint,
   Presentation,
   Stethoscope,
@@ -243,7 +242,7 @@ export const FACULTIES = {
   eyebrow: "Red UNICEN",
   title: "Articulación interdisciplinaria (Red UNICEN)",
   intro:
-    "Cinco facultades de la UNICEN articulan sus saberes para potenciar el alcance técnico, social y estético de la intervención.",
+    "Cuatro facultades de la UNICEN articulan sus saberes para potenciar el alcance técnico y social de la intervención.",
   items: [
     {
       icon: Stethoscope,
@@ -256,12 +255,6 @@ export const FACULTIES = {
       name: "Ciencias Humanas (FCH)",
       contribution:
         "Abordaje comunitario, dinamización del espacio público y evaluación de impacto socioambiental. Preparación de juegos didácticos para los niños y charlas a los adultos (recursos pedagógicos y expresivos).",
-    },
-    {
-      icon: Palette,
-      name: "Facultad de Arte (FA)",
-      contribution:
-        "Diseño visual del stand, estética de cartelería móvil, identidad gráfica y recursos expresivos/pedagógicos.",
     },
     {
       icon: Code2,
@@ -303,7 +296,7 @@ export const ACTION_PLAN = {
       {
         title: "Atención a adultos y divulgación",
         description:
-          "Paneles informativos diseñados con la Facultad de Arte y asesoramiento técnico veterinario.",
+          "Paneles informativos y asesoramiento técnico veterinario.",
       },
       {
         title: "Convocatoria a escuelas",
@@ -343,12 +336,11 @@ export const JOIN = {
   eyebrow: "Sumate",
   title: "¡Estamos buscando estudiantes para sumar al equipo!",
   description:
-    "Convocamos estudiantes de las cinco facultades de la UNICEN. Completá el formulario de inscripción y súmate al equipo ejecutor del proyecto.",
+    "Convocamos estudiantes de las cuatro facultades de la UNICEN. Completá el formulario de inscripción y súmate al equipo ejecutor del proyecto.",
   chips: [
     { label: "Veterinaria", icon: PawPrint },
     { label: "Humanas", icon: Users },
     { label: "Económicas", icon: BarChart3 },
-    { label: "Arte", icon: Palette },
     { label: "Exactas", icon: Code2 },
   ] satisfies JoinChip[],
   ctaLabel: "Completar formulario de inscripción",

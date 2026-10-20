@@ -1,5 +1,4 @@
 import { FACULTIES } from "@/data/content";
-import { cn } from "@/lib/utils";
 import { Blob } from "./decorative";
 import { FadeIn } from "./fade-in";
 import { SectionHeading, SectionShell } from "./section";
@@ -23,15 +22,12 @@ export function Faculties() {
         description={FACULTIES.intro}
       />
 
-      <div className="mt-10 grid gap-5 sm:grid-cols-2 md:mt-14 lg:grid-cols-6 lg:gap-6">
+      <div className="mt-10 grid gap-5 sm:grid-cols-2 md:mt-14 lg:gap-6">
         {FACULTIES.items.map((faculty, index) => (
           <FadeIn
             key={faculty.name}
             delay={index * 0.06}
-            className={cn(
-              "h-full",
-              index < 3 ? "lg:col-span-2" : "lg:col-span-3"
-            )}
+            className="h-full"
           >
             <article className="flex h-full flex-col rounded-3xl border border-tan-200/50 bg-white p-6 shadow-card transition-shadow hover:shadow-card-hover">
               <span
