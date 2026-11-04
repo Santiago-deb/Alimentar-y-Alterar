@@ -1,5 +1,5 @@
-import { Leaf } from "lucide-react";
-import { FOOTER, NAV_LINKS, SITE_TAGLINE } from "@/data/content";
+import { Leaf, Mail } from "lucide-react";
+import { CONTACT_EMAIL, FOOTER, NAV_LINKS, SITE_TAGLINE } from "@/data/content";
 
 export function SiteFooter() {
   return (
@@ -25,6 +25,15 @@ export function SiteFooter() {
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-cream-100/75">
               {FOOTER.institution}
             </p>
+            {CONTACT_EMAIL ? (
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-cream-50 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tan-300/60"
+              >
+                <Mail aria-hidden="true" className="size-4 text-tan-300" />
+                {CONTACT_EMAIL}
+              </a>
+            ) : null}
           </div>
 
           {/* Secciones */}

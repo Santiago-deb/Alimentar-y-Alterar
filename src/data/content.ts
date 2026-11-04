@@ -32,6 +32,9 @@ export const JOIN_FORM_URL =
  */
 export const SURVEY_FORM_URL = "https://forms.gle/imn3zQLfpUr4Evr59";
 
+/** Email oficial de contacto. Vacío = no se muestra. */
+export const CONTACT_EMAIL = "";
+
 /* ------------------------------------------------------------------ */
 /*  Identidad del sitio                                                */
 /* ------------------------------------------------------------------ */
@@ -79,6 +82,8 @@ export const NAV_LINKS: NavLink[] = [
   { label: "Especies", href: "#especies" },
   { label: "Red UNICEN", href: "#red-unicen" },
   { label: "El stand", href: "#stand" },
+  { label: "Jornadas", href: "#jornadas" },
+  { label: "Equipo", href: "#equipo" },
   { label: "Sumate", href: "#participa" },
 ];
 
@@ -326,6 +331,68 @@ export const ACTION_PLAN = {
       },
     ] satisfies PlanCard[],
   },
+};
+
+/* ------------------------------------------------------------------ */
+/*  Sección: Jornadas (primera jornada + próximas fechas)              */
+/* ------------------------------------------------------------------ */
+
+export type Photo = { src: string; alt: string };
+
+export const JORNADAS = {
+  id: "jornadas",
+  eyebrow: "Jornadas en el lago",
+  title: "Así fue nuestra primera jornada",
+  paragraphs: [
+    "En el marco del proyecto realizamos la primera jornada en el Lago del Fuerte. Instalamos el stand, estrenamos los primeros juegos y charlamos con las familias sobre por qué no hay que alimentar a la fauna del lago.",
+    "Además entregamos los primeros diplomas de «Cuidadores de la Fauna» a chicos y chicas que se comprometieron a promover una convivencia responsable entre los vecinos de Tandil y los animales del lago.",
+  ],
+  photos: [
+    { src: "/images/jornada/diplomas.jpg", alt: "Dos chicos muestran sus diplomas de Cuidadores de la Fauna frente al stand" },
+    { src: "/images/jornada/stand.jpg", alt: "El stand del proyecto armado en el parque del Lago del Fuerte" },
+    { src: "/images/jornada/telescopio.jpg", alt: "Un chico observa aves del lago con un telescopio" },
+    { src: "/images/jornada/rompecabezas.jpg", alt: "Chicos arman un rompecabezas de la fauna sobre el pasto" },
+    { src: "/images/jornada/huellas.jpg", alt: "Juego de huellas de animales sobre una lona en el pasto" },
+    { src: "/images/jornada/juego-dieta.jpg", alt: "Chicos juegan a clasificar alimentos en la mesa del stand" },
+    { src: "/images/jornada/clasificacion.jpg", alt: "Un chico clasifica tarjetas en cajas de colores" },
+    { src: "/images/jornada/supercomadreja.jpg", alt: "Afiche «¡Supercomadreja! Sus superpoderes» colgado en el stand" },
+    { src: "/images/jornada/carteles.jpg", alt: "Cartel hecho a mano: «Los carpinchos son de la fauna, no son mascotas»" },
+  ] satisfies Photo[],
+  next: {
+    title: "¡Vení a jugar y aprender en familia!",
+    description:
+      "Te esperamos en el stand de Alimentar y Alterar, en el Lago del Fuerte (Av. Alvear y Dr. Saavedra Lamas), cerca del área protegida.",
+    time: "15 a 18 h",
+    dates: ["Domingo 8 de noviembre", "Domingo 22 de noviembre", "Domingo 6 de diciembre"],
+    flyer: {
+      src: "/images/flyer-jornadas.jpg",
+      alt: "Flyer: Vení a jugar y aprender en familia. Próximas fechas 8 y 22 de noviembre y 6 de diciembre, de 15 a 18 h, en el Lago del Fuerte.",
+      width: 899,
+      height: 1599,
+    },
+  },
+};
+
+/* ------------------------------------------------------------------ */
+/*  Sección: Equipo (álbum por facultad)                               */
+/* ------------------------------------------------------------------ */
+
+export type TeamGroup = Photo & { name: string };
+
+export const EQUIPO = {
+  id: "equipo",
+  eyebrow: "Equipo",
+  title: "Quienes hacemos Alimentar y Alterar",
+  intro:
+    "Estudiantes de cuatro facultades de la UNICEN que estuvieron en la primera jornada.",
+  group: { src: "/images/equipo/todos.jpg", alt: "Foto grupal de todo el equipo frente al stand en el Lago del Fuerte" },
+  groups: [
+    { name: "Gestión del proyecto", src: "/images/equipo/gestion.jpg", alt: "El equipo de gestión del proyecto junto al stand" },
+    { name: "Ciencias Veterinarias", src: "/images/equipo/veterinaria.jpg", alt: "Estudiantes de Veterinaria en el parque del lago" },
+    { name: "Ciencias Humanas", src: "/images/equipo/humanas.jpg", alt: "Estudiantes de Humanas en el parque del lago" },
+    { name: "Ciencias Económicas", src: "/images/equipo/economicas.jpg", alt: "Estudiantes de Económicas en el parque del lago" },
+    { name: "Ciencias Exactas", src: "/images/equipo/exactas.jpg", alt: "Estudiantes de Exactas en el parque del lago" },
+  ] satisfies TeamGroup[],
 };
 
 /* ------------------------------------------------------------------ */
