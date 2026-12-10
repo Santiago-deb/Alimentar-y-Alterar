@@ -169,8 +169,8 @@ export const ABOUT = {
       value: "Micaela Noemí Guzman",
     },
     {
-      label: "Equipo Estudiantil Ejecutor",
-      value: "Abril Petz y Agustina Lucía Pereyra",
+      label: "Estudiante Ejecutora",
+      value: "Agustina Lucía Pereyra",
     },
     {
       label: "Docentes Tutores",
