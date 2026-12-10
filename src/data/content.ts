@@ -173,8 +173,8 @@ export const ABOUT = {
       value: "Micaela Noemí Guzman",
     },
     {
-      label: "Estudiante Ejecutora",
-      value: "Agustina Lucía Pereyra",
+      label: "Estudiantes Representantes",
+      value: "Micaela Noemí Guzman y Agustina Lucía Pereyra",
     },
     {
       label: "Docentes Tutores",
