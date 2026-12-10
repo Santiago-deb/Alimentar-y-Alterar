@@ -9,6 +9,7 @@ import { Jornadas } from "@/components/site/jornadas";
 import { Join } from "@/components/site/join";
 import { Navbar } from "@/components/site/navbar";
 import { Species } from "@/components/site/species";
+import { Fauna } from "@/components/site/fauna";
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
         <HighlightStrip />
         <About />
         <Species />
+        <Fauna />
         <Faculties />
         <ActionPlan />
         <Jornadas />
