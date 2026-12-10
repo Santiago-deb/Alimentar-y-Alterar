@@ -40,14 +40,27 @@ const securityHeaders = [
   },
 ];
 
-const nextConfig: NextConfig = {
-  poweredByHeader: false,
-  images: {
-    formats: ["image/avif", "image/webp"],
-  },
-  async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
-  },
-};
+/*
+ * EXPORT_ESTATICO=1 arma la versión estática (carpeta out/) que se publica en
+ * Firebase Hosting (alimentar-y-alterar.web.app). Ahí los headers de seguridad
+ * los pone firebase.json; Vercel sigue usando la configuración normal.
+ */
+const exportEstatico = process.env.EXPORT_ESTATICO === "1";
+
+const nextConfig: NextConfig = exportEstatico
+  ? {
+      output: "export",
+      poweredByHeader: false,
+      images: { unoptimized: true },
+    }
+  : {
+      poweredByHeader: false,
+      images: {
+        formats: ["image/avif", "image/webp"],
+      },
+      async headers() {
+        return [{ source: "/:path*", headers: securityHeaders }];
+      },
+    };
 
 export default nextConfig;
