@@ -1,5 +1,5 @@
-import { Leaf, Mail } from "lucide-react";
-import { CONTACT_EMAIL, FOOTER, NAV_LINKS, SITE_TAGLINE } from "@/data/content";
+import { Instagram, Leaf, Mail } from "lucide-react";
+import { CONTACT_EMAIL, FOOTER, INSTAGRAM_URL, NAV_LINKS, SITE_TAGLINE } from "@/data/content";
 
 export function SiteFooter() {
   return (
@@ -34,6 +34,15 @@ export function SiteFooter() {
                 {CONTACT_EMAIL}
               </a>
             ) : null}
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 flex min-h-11 w-fit items-center gap-2 text-sm font-semibold text-cream-50 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tan-300/60"
+            >
+              <Instagram aria-hidden="true" className="size-4 text-tan-300" />
+              @alimentaryalterar
+            </a>
           </div>
 
           {/* Secciones */}
